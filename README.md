@@ -67,7 +67,3 @@ Where the tools come from. ทุกรายการดาวน์โหล�
 
 ถ้าเพิ่ม dependency ใหม่ ให้ตรวจผู้ดูแลและแหล่งแบบเดียวกัน แล้วบันทึกใน `docs/L1.md` (Before adding a dependency, check its maintainer and source the same way and record it.)
 
-## นโยบาย AI ขั้น R0
-
-AI policy, level R0: ถามให้ AI อธิบายได้ แต่ห้ามวางcode หรือ test ที่ AI เขียนให้ และให้เขียนบรรทัด `AI used for: … / none` ใน `docs/L1.md`
-(Ask AI to explain, never paste AI-written code or tests; record it in the `AI used for:` line.)
